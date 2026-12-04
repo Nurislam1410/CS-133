@@ -48,6 +48,7 @@ The CSV is not stored in this repo. Download it from the DOI link above and set 
 
 ```
 CS-133/
+├── practice_notebooks/                 # copies of P1, P2 and P3, as requested in the Nov 23 announcement
 ├── Notebooks/
 │   ├── P1_initial_exploration.ipynb   # data types, missing data, relplot, catplot, small multiples
 │   └── P2_EDA_questions.ipynb         # filtering, scatter, distribution, interactive Plotly line
